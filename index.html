@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Matías Leikam — Estudiante de Medicina</title>
-<meta name="description" content="Matías Leikam, estudiante de medicina. Clases particulares, apoyo académico y trabajo part-time para financiar sus estudios.">
+<title>Matías Leikam — Perfil profesional</title>
+<meta name="description" content="Matías Leikam: técnico en Turismo, formación administrativa y experiencia en ventas, atención al público y gastronomía.">
 <meta name="color-scheme" content="dark light">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,15 +19,15 @@
      Requiere estar publicado online, con URLs absolutas. -->
 <meta property="og:type"        content="profile">
 <meta property="og:locale"      content="es_AR">
-<meta property="og:title"       content="Matías Leikam — Estudiante de Medicina">
-<meta property="og:description" content="Clases particulares y trabajo part-time para financiar la carrera. Escribime por WhatsApp.">
-<meta property="og:url"         content="https://TU-DOMINIO.com/">
-<meta property="og:image"       content="https://TU-DOMINIO.com/vista-previa.jpg">
-<meta property="og:image:alt"   content="Matías Leikam, estudiante de Medicina">
+<meta property="og:title"       content="Matías Leikam — Perfil profesional">
+<meta property="og:description" content="Formación y experiencia profesional en turismo, ventas, administración y servicios.">
+<meta property="og:url"         content="https://sachalihuel-web.github.io/cv-medico/">
+<meta property="og:image"       content="https://sachalihuel-web.github.io/cv-medico/matias.jpg">
+<meta property="og:image:alt"   content="Retrato profesional de Matías Leikam">
 <meta name="twitter:card"        content="summary_large_image">
-<meta name="twitter:title"       content="Matías Leikam — Estudiante de Medicina">
-<meta name="twitter:description" content="Clases particulares y trabajo part-time para financiar la carrera.">
-<meta name="twitter:image"       content="https://TU-DOMINIO.com/vista-previa.jpg">
+<meta name="twitter:title"       content="Matías Leikam — Perfil profesional">
+<meta name="twitter:description" content="Formación y experiencia profesional en turismo, ventas, administración y servicios.">
+<meta name="twitter:image"       content="https://sachalihuel-web.github.io/cv-medico/matias.jpg">
 
 <style>
 /* ============================================================
@@ -571,129 +571,288 @@ section{ padding:clamp(52px, 8vw, 96px) var(--gut); border-bottom:1px solid var(
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script>
-/* ============================================================
-   ▼▼▼  ZONA EDITABLE  ▼▼▼
-   Todo lo que está entre [corchetes] es un dato que falta.
-   ============================================================ */
+/* Datos profesionales actualizados con el CV aportado. */
 const DATOS = {
-
-  nombre:    "Matías Leikam",
-  iniciales: "ML",
-  titulo:    "Estudiante de Medicina",
-
-  // Frase grande del encabezado. Se pinta en 3 colores:
-  // dim = apagado · normal = tinta · hl = acento lima
-  claim: [
-    { t:"Medicina ",        c:""     },
-    { t:"en curso",         c:"hl"   },
-    { t:". Trabajo real ",  c:""     },
-    { t:"para costearla",   c:"dim"  },
-    { t:".",                c:""     }
-  ],
-
-  // Coordenadas estilo portfolio. Valle María, Entre Ríos ≈ 31.99° S · 60.59° W
-  coords: "31.99° S · 60.59° W",
-
-  // Números grandes del encabezado
-  contadores: [
-    { n:"27",    l:"Años" },
-    { n:"4",     l:"Años en atención al público" },
-    { n:"[N]º",  l:"Año de carrera" },
-    { n:"2026",  l:"Cursando" }
-  ],
-
-  foto:      "matias.jpg",             // foto en esta misma carpeta
-  whatsapp:  "5493434725386",          // +54 9 343 472-5386 (Valle María, Entre Ríos)
-  ciudad:    "Valle María, Entre Ríos", // el email va en el bloque "contacto", más abajo
-  instagram: "https://www.instagram.com/matiasleikam.turismo/",
-
-  aviso: "Esta página está <strong>incompleta</strong>: lo que aparece " +
-         "<span class='ph'>[entre corchetes]</span> son datos que Matías todavía tiene que " +
-         "confirmar. Antes de mandarla a un empleador o publicarla, hay que reemplazarlos y borrar este aviso.",
-
-  // Cinta deslizante bajo el encabezado
-  marquee: ["Medicina","Anatomía","Fisiología","Biología","Química","Matemática","Ingreso a Medicina"],
-
-  perfil: "Estudio [N]º año de Medicina en [Universidad]. Soy Técnico en Turismo y Técnico " +
-          "Electromecánico, y trabajé cuatro años como mozo y en atención al público. Busco un " +
-          "trabajo part-time que me permita cubrir los gastos de la carrera sin descuidar el estudio. " +
-          "Doy clases particulares con material propio, armado según lo que cada alumno necesita, " +
-          "y hago seguimiento con las familias.",
-
-  // Los tres pasos (Ordeno / Analizo / Comunico) — adaptados a clases
-  pasos: [
-    { k:"Diagnostico", t:"Veo dónde está el problema",
-      d:"Primera clase sin cargo para detectar qué temas fallan y por qué, antes de arrancar." },
-    { k:"Armo", t:"Preparo material propio",
-      d:"Resúmenes, ejercicios y exámenes viejos seleccionados según el programa de su colegio." },
-    { k:"Sigo", t:"Mantengo el ritmo",
-      d:"Reporte del avance a las familias y ajuste del plan si el alumno se traba en algo." }
-  ],
-
-  formacion: [
-    { cuando:"[2023] — Actualidad", titulo:"Medicina — [N]º año", lugar:"[Universidad] · [Ciudad], Argentina" },
-    { cuando:"[año]",  titulo:"Técnico en Turismo",        lugar:"[Institución] · Entre Ríos" },
-    { cuando:"[año]",  titulo:"Técnico Electromecánico",   lugar:"[Institución] · Entre Ríos" },
-    { cuando:"[año]",  titulo:"Marketing Digital",         lugar:"[Institución] · Online" },
-    { cuando:"[año]",  titulo:"Entrenamiento Funcional · Running Team · Monitor Deportivo", lugar:"[Institución]" },
-    { cuando:"[año de egreso]", titulo:"Secundario completo", lugar:"[Colegio] · [Ciudad]" }
-  ],
-
-  experiencia: [
+  "nombre": "Matías Leikam",
+  "iniciales": "ML",
+  "titulo": "Estudiante de Medicina · Técnico en Turismo",
+  "claim": [
     {
-      cuando:"[año] — [año] · 4 años",
-      puesto:"Mozo en servicios y atención al público",
-      lugar:"[Empresa o restaurante] · Valle María, Entre Ríos",
-      puntos:[
-        "Atención al público y trabajo en equipo en servicios gastronómicos durante cuatro años.",
-        "[Tareas adicionales: caja, reposición, apertura y cierre]."
-      ],
-      tags:["Atención al público","Servicios"]
+      "t": "Formación ",
+      "c": ""
     },
     {
-      cuando:"[2024] — Actualidad",
-      puesto:"Clases particulares",
-      lugar:"Independiente · Valle María",
-      puntos:[
-        "[Cantidad] alumnos acompañados, con [resultado concreto: ej. mejora de notas o aprobación del ingreso].",
-        "Preparación de material propio y seguimiento del avance con las familias."
-      ],
-      tags:["Docencia","Ingreso a Medicina"]
+      "t": "y experiencia",
+      "c": "hl"
+    },
+    {
+      "t": ". Compromiso ",
+      "c": ""
+    },
+    {
+      "t": "con el trabajo",
+      "c": "dim"
+    },
+    {
+      "t": ".",
+      "c": ""
     }
   ],
-
-  servicios: [
-    { icono:"book", k:"Clases", titulo:"Clases particulares",
-      texto:"[Biología, química y matemática] para secundaria y preparación para el ingreso a Medicina. " +
-            "Clases de [1 hora] presenciales u online." },
-    { icono:"check", k:"Apoyo", titulo:"Apoyo universitario",
-      texto:"Ayuda con [anatomía, histología y fisiología] para estudiantes de primer y segundo año " +
-            "de carreras de la salud." },
-    { icono:"calendar", k:"Part-time", titulo:"Trabajo part-time",
-      texto:"Atención al público y tareas administrativas; también disponible para ayudantías o " +
-            "investigación. [X] horas semanales, tardes y fines de semana." }
+  "coords": "Entre Ríos · Argentina",
+  "contadores": [
+    {
+      "n": "29",
+      "l": "Años según CV"
+    },
+    {
+      "n": "5",
+      "l": "Experiencias laborales"
+    },
+    {
+      "n": "2020",
+      "l": "Egreso en Turismo"
+    },
+    {
+      "n": "2016",
+      "l": "Egreso técnico"
+    }
   ],
-
-  disponibilidad: [
-    { k:"Lunes a viernes", v:"[desde las 18:00]" },
-    { k:"Sábados",         v:"[todo el día]" },
-    { k:"Domingos",        v:"[a convenir]" },
-    { k:"Carga máxima",    v:"[20 horas semanales]" }
+  "foto": "matias.jpg",
+  "whatsapp": "5493434725386",
+  "ciudad": "Concepción del Uruguay, Entre Ríos",
+  "instagram": "https://www.instagram.com/matiasleikam.turismo/",
+  "marquee": [
+    "Turismo",
+    "Administración",
+    "Ventas",
+    "Atención al cliente",
+    "Gastronomía",
+    "Medicina"
   ],
-
-  herramientas: [
-    { grupo:"Estudio",     items:["Anatomía","Fisiología","Histología","Farmacología","Semiología"] },
-    { grupo:"Para dar clases", items:["Biología","Química","Matemática","Preparación de ingresos"] },
-    { grupo:"Digital",     items:["Marketing digital","Google Workspace","Excel","Canva","Zoom"] },
-    { grupo:"Idiomas",     items:["Español nativo","Inglés [nivel]"] }
+  "perfil": "Soy Técnico en Turismo, Técnico Mecánico Electricista, Auxiliar Administrativo Contable y Gestor General. Cuento con experiencia en ventas, atención al público, gastronomía y proyectos turísticos. Me considero responsable, puntual y comprometido, con capacidad para trabajar en equipo. También estudio Medicina y ofrezco apoyo académico, tal como se presenta en mi perfil profesional.",
+  "pasos": [
+    {
+      "k": "Responsabilidad",
+      "t": "Compromiso con el trabajo",
+      "d": "Puntualidad, cumplimiento de tareas y atención a las necesidades del cliente."
+    },
+    {
+      "k": "Organización",
+      "t": "Gestión operativa",
+      "d": "Experiencia en caja, control de stock, ventas y planificación de proyectos turísticos."
+    },
+    {
+      "k": "Colaboración",
+      "t": "Trabajo en equipo",
+      "d": "Experiencia en servicios gastronómicos, eventos y atención al público."
+    }
   ],
-
-  contacto: [
-    { icono:"wa",   k:"WhatsApp",  v:"+54 9 343 472-5386", href:"" },
-    { icono:"mail", k:"Email",     v:"[email de Matías]",  href:"" },
-    { icono:"pin",  k:"Ubicación", v:"Valle María, Entre Ríos" },
-    { icono:"ig",   k:"Instagram", v:"@matiasleikam.turismo",
-      href:"https://www.instagram.com/matiasleikam.turismo/" }
+  "formacion": [
+    {
+      "cuando": "En curso",
+      "titulo": "Medicina",
+      "lugar": "Estudios en curso según perfil previo"
+    },
+    {
+      "cuando": "2020",
+      "titulo": "Tecnicatura en Turismo",
+      "lugar": "Universidad Autónoma de Entre Ríos (UADER) · Graduado"
+    },
+    {
+      "cuando": "2016",
+      "titulo": "Técnico Mecánico Electricista",
+      "lugar": "EET N.º 1 Dr. Materi · Graduado"
+    },
+    {
+      "cuando": "Formación complementaria",
+      "titulo": "Marketing Digital",
+      "lugar": "Universidad de Buenos Aires (UBA) · Modalidad virtual"
+    },
+    {
+      "cuando": "Formación complementaria",
+      "titulo": "Ventas y Finanzas",
+      "lugar": "Universidad Nacional de Córdoba (UNC) · Modalidad virtual"
+    },
+    {
+      "cuando": "Formación complementaria",
+      "titulo": "Auxiliar Administrativo Contable",
+      "lugar": "Formación administrativa y contable"
+    },
+    {
+      "cuando": "Formación complementaria",
+      "titulo": "Gestor General",
+      "lugar": "Gestión general"
+    }
+  ],
+  "experiencia": [
+    {
+      "cuando": "2024 — 2026",
+      "puesto": "Atención al público y apoyo gastronómico",
+      "lugar": "Hamburguesería Don Pancho",
+      "puntos": [
+        "Apertura y cierre de caja.",
+        "Control de stock y atención al público.",
+        "Ayudante de cocina."
+      ],
+      "tags": [
+        "Caja",
+        "Inventario",
+        "Gastronomía"
+      ]
+    },
+    {
+      "cuando": "2020 — 2022",
+      "puesto": "Pasantía en turismo",
+      "lugar": "Municipalidad de Valle María",
+      "puntos": [
+        "Planificación y ejecución de proyectos turísticos en la localidad.",
+        "Participación en proyectos para el Balneario Valle María.",
+        "Atención de barra y preparación de tragos."
+      ],
+      "tags": [
+        "Turismo",
+        "Proyectos",
+        "Servicio"
+      ]
+    },
+    {
+      "cuando": "2020 — 2021",
+      "puesto": "Atención al público",
+      "lugar": "Complejo de Piletas Valle María",
+      "puntos": [
+        "Venta, cobro y asesoramiento a visitantes.",
+        "Atención simultánea de clientes y gestión de atención en el kiosco."
+      ],
+      "tags": [
+        "Ventas",
+        "Caja",
+        "Atención al cliente"
+      ]
+    },
+    {
+      "cuando": "2018 — 2020",
+      "puesto": "Mozo",
+      "lugar": "Servicio de catering Silvia",
+      "puntos": [
+        "Servicio de mesa en casamientos, cumpleaños y fiestas de quince años.",
+        "Atención a comensales y servicio de bandejas."
+      ],
+      "tags": [
+        "Eventos",
+        "Gastronomía"
+      ]
+    },
+    {
+      "cuando": "2017 — 2019",
+      "puesto": "Sector de ventas",
+      "lugar": "Maderera Valle María",
+      "puntos": [
+        "Venta y asesoramiento sobre materiales de construcción y cabañas prefabricadas.",
+        "Venta de paneles solares y termotanques solares."
+      ],
+      "tags": [
+        "Ventas",
+        "Asesoramiento comercial"
+      ]
+    }
+  ],
+  "servicios": [
+    {
+      "icono": "book",
+      "k": "Apoyo académico",
+      "titulo": "Clases particulares",
+      "texto": "Apoyo académico y preparación de material de estudio. Materias, modalidad y horarios a coordinar."
+    },
+    {
+      "icono": "check",
+      "k": "Administración",
+      "titulo": "Gestión y atención al público",
+      "texto": "Experiencia en caja, control de stock, atención al cliente, ventas y tareas de apoyo operativo."
+    },
+    {
+      "icono": "calendar",
+      "k": "Turismo y servicios",
+      "titulo": "Oportunidades laborales",
+      "texto": "Interés en oportunidades en turismo, administración, comercio y gastronomía. Jornada y horarios a convenir."
+    }
+  ],
+  "disponibilidad": [
+    {
+      "k": "Jornada",
+      "v": "A convenir"
+    },
+    {
+      "k": "Horarios",
+      "v": "A coordinar según estudios"
+    },
+    {
+      "k": "Modalidad",
+      "v": "Según el puesto"
+    },
+    {
+      "k": "Contacto",
+      "v": "WhatsApp o correo"
+    }
+  ],
+  "herramientas": [
+    {
+      "grupo": "Administración",
+      "items": [
+        "Excel nivel medio",
+        "Word avanzado",
+        "Caja",
+        "Control de stock"
+      ]
+    },
+    {
+      "grupo": "Comercial",
+      "items": [
+        "Marketing digital",
+        "Ventas y finanzas",
+        "Atención al cliente"
+      ]
+    },
+    {
+      "grupo": "Turismo y servicios",
+      "items": [
+        "Proyectos turísticos",
+        "Gastronomía",
+        "Eventos",
+        "Trabajo en equipo"
+      ]
+    },
+    {
+      "grupo": "Idiomas",
+      "items": [
+        "Español",
+        "Portugués nivel 1"
+      ]
+    }
+  ],
+  "contacto": [
+    {
+      "icono": "wa",
+      "k": "WhatsApp",
+      "v": "+54 9 343 472-5386",
+      "href": ""
+    },
+    {
+      "icono": "mail",
+      "k": "Email",
+      "v": "matiasleikam12@gmail.com",
+      "href": "mailto:matiasleikam12@gmail.com"
+    },
+    {
+      "icono": "pin",
+      "k": "Ubicación",
+      "v": "Concepción del Uruguay, Entre Ríos, Argentina"
+    },
+    {
+      "icono": "ig",
+      "k": "Instagram",
+      "v": "@matiasleikam.turismo",
+      "href": "https://www.instagram.com/matiasleikam.turismo/"
+    }
   ]
 };
 /* ============================================================
@@ -752,10 +911,10 @@ const hero = `
     <div class="portrait">${
       d.foto ? `<img src="${esc(d.foto)}" alt="Foto de ${esc(d.nombre)}">` : esc(d.iniciales)
     }</div>
-    <span class="hero-badge"><span class="pulse"></span>Disponible para clases y part-time</span>
+    <span class="hero-badge"><span class="pulse"></span>Disponible para oportunidades laborales</span>
   </div>
   <h1>${claimHTML}</h1>
-  <p class="hero-claim">${esc(d.titulo)} · ${ph(d.ciudad)}. Doy clases particulares y busco trabajo part-time para financiar la carrera.</p>
+  <p class="hero-claim">${esc(d.titulo)} · ${ph(d.ciudad)}. Experiencia en ventas, administración, turismo y atención al público.</p>
   <p class="coords">${ph(d.coords)}</p>
 
   <div class="counters">
@@ -779,12 +938,8 @@ const hero = `
 
 const perfil = `
 <section id="perfil">
-  <div class="aviso rv" style="margin-bottom:36px">
-    <span>${svg("alert")}</span>
-    <span>${d.aviso}</span>
-  </div>
 
-  ${cab("01", "Perfil", "Estudiante y trabajador", "")}
+  ${cab("01", "Perfil", "Perfil profesional", "")}
   <p class="perfil-lead rv">${ph(d.perfil)}</p>
 
   <div class="pasos rv">
@@ -799,7 +954,7 @@ const perfil = `
 
 const formacion = `
 <section id="formacion">
-  ${cab("02", "Formación", "Aprendizaje en curso", "")}
+  ${cab("02", "Formación", "Formación académica", "")}
   ${lineaTiempo(d.formacion, (f) => `
      <h3>${ph(f.titulo)}</h3>
      <p class="tl-where">${ph(f.lugar)}</p>`)}
@@ -807,7 +962,7 @@ const formacion = `
 
 const experiencia = `
 <section id="experiencia">
-  ${cab("03", "Experiencia", "Trabajo y voluntariado", "")}
+  ${cab("03", "Experiencia", "Experiencia laboral", "")}
   ${lineaTiempo(d.experiencia, (e) => `
      <h3>${ph(e.puesto)}</h3>
      <p class="tl-where">${ph(e.lugar)}</p>
@@ -817,7 +972,7 @@ const experiencia = `
 
 const servicios = `
 <section id="servicios">
-  ${cab("04", "Servicios", "Qué ofrezco", "Tres formas de trabajar conmigo. Los precios los acordamos según el caso.")}
+  ${cab("04", "Servicios", "Qué ofrezco", "Áreas de interés y experiencia profesional.")}
   <div class="cards" style="margin-top:32px">
     ${d.servicios.map((s) =>
       `<article class="card rv">
@@ -869,8 +1024,8 @@ const contacto = `
 
 const final = `
 <div class="final">
-  <h2 class="rv">Busco un trabajo que me deje seguir estudiando.</h2>
-  <p class="rv">Si te sirve mi perfil para clases particulares o para un part-time, escribime y lo vemos.</p>
+  <h2 class="rv">Abierto a nuevas oportunidades laborales.</h2>
+  <p class="rv">Contactame para conversar sobre oportunidades laborales o apoyo académico.</p>
   <div class="acciones rv">
     <a class="cta" href="${esc(waLink)}" target="_blank" rel="noopener">${svg("wa")} Escribime por WhatsApp</a>
     <button class="cta ghost" id="btnShare2" type="button">Compartir esta página</button>
@@ -881,7 +1036,7 @@ document.getElementById("shell").innerHTML =
   hero + perfil + formacion + experiencia + servicios + herramientas + disponibilidad + contacto + final +
   `<footer class="foot">
      <span>© 2026 ${esc(d.nombre)}</span>
-     <span>Estudiante de Medicina · Documento en preparación</span>
+     <span>Perfil profesional · Formación y experiencia</span>
    </footer>`;
 
 document.getElementById("btnWa").href = waLink;
