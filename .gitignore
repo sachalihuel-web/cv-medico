@@ -1,0 +1,14 @@
+# Basura del sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editores
+.vscode/
+.idea/
+*.swp
+
+# Temporales y respaldos
+*.bak
+*.tmp
+*~
